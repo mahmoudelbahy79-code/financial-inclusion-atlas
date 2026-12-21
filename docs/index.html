@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Financial Inclusion Atlas</title>
+<style>
+:root{--ink:#1b2430;--muted:#5b6572;--line:#e4e7eb;--accent:#c2410c;--bg:#ffffff;--soft:#f8f9fb}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.62 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:940px;margin:0 auto;padding:52px 24px 80px}
+h1{font-size:35px;line-height:1.15;margin:0 0 10px;letter-spacing:-.022em}
+h2{font-size:21px;margin:52px 0 12px;letter-spacing:-.01em}
+h3{font-size:16px;margin:26px 0 6px}
+p,li{color:#2b3542}
+.lede{font-size:18px;color:var(--muted);margin:0 0 30px;max-width:44em}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:30px 0}
+.kpi{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.kpi b{display:block;font-size:25px;letter-spacing:-.02em}
+.kpi span{font-size:13px;color:var(--muted)}
+figure{margin:26px 0}
+img{width:100%;height:auto;border:1px solid var(--line);border-radius:10px}
+figcaption{font-size:13px;color:var(--muted);margin-top:8px}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:14px 0}
+th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line)}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+td.num{text-align:right;font-variant-numeric:tabular-nums}
+tr.egypt td{background:#fff4ed;font-weight:600}
+code{background:var(--soft);border:1px solid var(--line);border-radius:4px;padding:1px 5px;font-size:13px}
+.note{background:var(--soft);border-left:3px solid var(--accent);padding:14px 18px;border-radius:0 8px 8px 0;font-size:15.5px;margin:26px 0}
+footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+a{color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Connectivity is not the constraint</h1>
+<p class="lede">Account ownership, internet access and income across 161 economies,
+built from World Bank data by an open, tested pipeline. The question: when people get online, do they
+get a bank account too?</p>
+
+<div class="kpis">
+  <div class="kpi"><b>161</b><span>economies in the panel</span></div>
+  <div class="kpi"><b>71%</b><span>median account ownership</span></div>
+  <div class="kpi"><b>6 pp</b><span>median account holders without a digital payment</span></div>
+  <div class="kpi"><b>0.62</b><span>R² with access and income together</span></div>
+</div>
+
+<p class="note"><b>Egypt, 2024.</b> 75% of adults use the
+internet, but only 43% hold an account. Account ownership is
+<b>26 percentage points below</b> what its income and connectivity alone
+would predict, and lower than 80% of the economies here.</p>
+
+<h2>1. Two models, one uncomfortable result</h2>
+<p>On its own, internet access tracks account ownership closely: a slope of
+0.66 and an R² of 0.52 across 151 economies.
+Add income, and the picture changes. The coefficient on internet users falls to
+0.07 with a t-statistic of
+0.66: statistically indistinguishable from zero. Income, at
+14.88 per log point, carries the model.</p>
+<p>The two regressors are correlated (variance inflation factor
+5.0), so the standard errors are wide, and the honest reading is
+narrow: <b>in a cross-section of countries, connectivity adds little once income is in the model</b>.
+Being online is close to a necessary condition for a digital account; it is nowhere near a sufficient one.</p>
+<table><thead><tr><th>Term</th><th>Model 1: access only</th><th>Model 2: access + income</th></tr></thead><tbody><tr><td>Internet users (pp)</td><td>0.657</td><td>0.068 (t 0.66)</td></tr><tr><td>log GDP per capita</td><td>not included</td><td>14.88 (t 6.37)</td></tr><tr><td>R²</td><td>0.520</td><td>0.623</td></tr><tr><td>Observations</td><td>151</td><td>151</td></tr></tbody></table>
+<figure><img src="assets/account-vs-internet.png" alt="account-vs-internet.png"><figcaption>Each dot is a country at its most recent Global Findex round; the line is the fitted model at mean income. The vertical distance from the line is what access and income leave unexplained.</figcaption></figure>
+
+<h2>2. Where access does not become an account</h2>
+<p>The residual is the interesting quantity. Countries far above the line turn connectivity into
+accounts: mobile money, agent banking, digital ID. Countries far below it have the pipes but not the
+plumbing. The ten widest gaps between internet penetration and account ownership:</p>
+<figure><img src="assets/coverage-gap.png" alt="coverage-gap.png"><figcaption>Internet users minus account ownership, in percentage points, latest survey round. Egypt is highlighted.</figcaption></figure>
+<table><thead><tr><th>Country</th><th>Year</th><th>Account %</th><th>Internet %</th><th>Gap (pp)</th></tr></thead><tbody><tr><td>Lebanon</td><td class="num">2,024.0</td><td class="num">23.0</td><td class="num">80.6</td><td class="num">57.6</td></tr><tr><td>Iraq</td><td class="num">2,024.0</td><td class="num">30.2</td><td class="num">81.5</td><td class="num">51.3</td></tr><tr><td>Jordan</td><td class="num">2,024.0</td><td class="num">46.5</td><td class="num">95.6</td><td class="num">49.2</td></tr><tr><td>Libya</td><td class="num">2,024.0</td><td class="num">33.1</td><td class="num">82.0</td><td class="num">48.8</td></tr><tr><td>Morocco</td><td class="num">2,024.0</td><td class="num">44.4</td><td class="num">91.2</td><td class="num">46.8</td></tr><tr><td>Algeria</td><td class="num">2,024.0</td><td class="num">35.3</td><td class="num">77.4</td><td class="num">42.1</td></tr><tr><td>Albania</td><td class="num">2,024.0</td><td class="num">46.1</td><td class="num">85.9</td><td class="num">39.8</td></tr><tr><td>Tunisia</td><td class="num">2,024.0</td><td class="num">37.8</td><td class="num">76.5</td><td class="num">38.7</td></tr><tr><td>Nicaragua</td><td class="num">2,024.0</td><td class="num">23.5</td><td class="num">61.4</td><td class="num">37.9</td></tr><tr><td>Azerbaijan</td><td class="num">2,024.0</td><td class="num">56.3</td><td class="num">90.4</td><td class="num">34.1</td></tr></tbody></table>
+
+<h2>3. An account is not a working account</h2>
+<p>Owning an account and using it are different facts. Comparing account ownership with the share of
+adults who made or received a digital payment in the past year separates the two. The median economy
+in the panel has 6 percentage points of account holders who did not pay
+digitally in the past year; India, with near-universal account ownership, sits about
+41 points below the diagonal.</p>
+<figure><img src="assets/account-vs-usage.png" alt="account-vs-usage.png"><figcaption>The dashed line is perfect conversion: every account holder also makes digital payments. Distance below the line is dormancy.</figcaption></figure>
+<table><thead><tr><th>Country</th><th>Account %</th><th>Digital payment %</th><th>Account, no payment (pp)</th></tr></thead><tbody><tr><td>India</td><td class="num">89.0</td><td class="num">48.5</td><td class="num">40.6</td></tr><tr><td>Sri Lanka</td><td class="num">81.7</td><td class="num">47.3</td><td class="num">34.4</td></tr><tr><td>Nepal</td><td class="num">60.0</td><td class="num">28.1</td><td class="num">31.9</td></tr><tr><td>Ethiopia</td><td class="num">48.8</td><td class="num">20.7</td><td class="num">28.2</td></tr><tr><td>Mauritius</td><td class="num">89.6</td><td class="num">64.0</td><td class="num">25.6</td></tr><tr><td>Jamaica</td><td class="num">73.3</td><td class="num">49.7</td><td class="num">23.6</td></tr></tbody></table>
+
+<h2>4. Who is left out inside the country</h2>
+<p>National averages hide the distribution. Egypt's poorest 40% hold accounts at
+33%, 10 points below the national rate, and
+the male-female gap is 6 points. Across the Middle East and North Africa
+the gender gap ranges from a few points to more than forty.</p>
+<figure><img src="assets/gender-gap-mena.png" alt="gender-gap-mena.png"><figcaption>Male minus female account ownership across Middle East and North Africa.</figcaption></figure>
+<table><thead><tr><th>Country</th><th>Year</th><th>Account %</th><th>Internet %</th><th>Digital payment %</th><th>Poorest 40% account %</th><th>Access gap (pp)</th><th>Dormancy (pp)</th></tr></thead><tbody><tr><td>Egypt, Arab Rep.</td><td class="num">2,024.0</td><td class="num">43.1</td><td class="num">74.6</td><td class="num">36.3</td><td class="num">33.1</td><td class="num">31.5</td><td class="num">6.8</td></tr></tbody></table>
+
+<h2>5. Methods, sources and limits</h2>
+<ul>
+<li><b>Data.</b> World Bank World Development Indicators through the public API, no key:
+<code>FX.OWN.TOTL.ZS</code> (account ownership), <code>FX.OWN.TOTL.FE.ZS</code> and
+<code>FX.OWN.TOTL.MA.ZS</code> (female, male), <code>FX.OWN.TOTL.40.ZS</code> (poorest 40%),
+<code>g20.any</code> (made or received a digital payment), <code>IT.NET.USER.ZS</code> (internet users),
+<code>IT.CEL.SETS.P2</code> (mobile subscriptions), <code>NY.GDP.PCAP.PP.CD</code> (GDP per capita, PPP).
+The account and payment indicators come from the Global Findex survey, fielded in rounds (2011, 2014,
+2017, 2021, and the 2025 round published as 2024 data).</li>
+<li><b>One row per country</b>, at its most recent round, with the explanatory variables read from the
+same calendar year. Nothing is interpolated; a missing value stays missing and the models use complete
+cases only.</li>
+<li><b>Aggregates removed.</b> Regional and income-group aggregates are dropped so they cannot
+double-count real economies.</li>
+<li><b>What this cannot say.</b> None of this is causal. Rich countries have both better connectivity
+and deeper banking systems, and a cross-section cannot separate the two. Survey self-reports undercount
+informal saving, and mobile-money accounts count as accounts in the Findex definition.</li>
+<li><b>Reproducibility.</b> <code>make data</code> re-fetches the snapshot, <code>make report</code>
+rebuilds this page, and CI rebuilds both and fails if the committed snapshot or page changes.</li>
+</ul>
+
+<footer>Generated by <code>python -m fin_atlas all</code> from
+<a href="https://github.com/mahmoudelbahy79-code/financial-inclusion-atlas">financial-inclusion-atlas</a>.
+Data: World Bank WDI / Global Findex (CC BY 4.0). Analysis and code: MIT.</footer>
+</div>
+</body>
+</html>
