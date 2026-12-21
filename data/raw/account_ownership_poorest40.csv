@@ -1,0 +1,900 @@
+country_code,country,year,value
+AFE,Africa Eastern and Southern,2024,49.101
+AFE,Africa Eastern and Southern,2021,41.646
+AFE,Africa Eastern and Southern,2017,35.601
+AFE,Africa Eastern and Southern,2014,25.155
+AFE,Africa Eastern and Southern,2011,14.462
+AFW,Africa Western and Central,2024,44.876
+AFW,Africa Western and Central,2021,34.367
+AFW,Africa Western and Central,2017,26.739
+AFW,Africa Western and Central,2014,21.678
+AFW,Africa Western and Central,2011,10.839
+ARB,Arab World,2024,37.251
+ARB,Arab World,2021,28.933
+ARB,Arab World,2017,31.762
+ARB,Arab World,2014,21.792
+ARB,Arab World,2011,15.311
+CSS,Caribbean small states,2024,71.811
+CSS,Caribbean small states,2017,77.077
+CSS,Caribbean small states,2014,37.38
+CEB,Central Europe and the Baltics,2024,77.755
+CEB,Central Europe and the Baltics,2021,84.068
+CEB,Central Europe and the Baltics,2017,70.172
+CEB,Central Europe and the Baltics,2014,66.161
+CEB,Central Europe and the Baltics,2011,59.256
+EAR,Early-demographic dividend,2024,63.94
+EAR,Early-demographic dividend,2021,58.436
+EAR,Early-demographic dividend,2017,53.923
+EAR,Early-demographic dividend,2014,35.055
+EAR,Early-demographic dividend,2011,22.612
+EAS,East Asia & Pacific,2024,78.442
+EAS,East Asia & Pacific,2021,75.978
+EAS,East Asia & Pacific,2017,64.08
+EAS,East Asia & Pacific,2014,65.228
+EAS,East Asia & Pacific,2011,45.768
+EAP,East Asia & Pacific (excluding high income),2024,76.158
+EAP,East Asia & Pacific (excluding high income),2021,73.219
+EAP,East Asia & Pacific (excluding high income),2017,60.279
+EAP,East Asia & Pacific (excluding high income),2014,61.344
+EAP,East Asia & Pacific (excluding high income),2011,39.603
+TEA,East Asia & Pacific (IDA & IBRD countries),2024,76.158
+TEA,East Asia & Pacific (IDA & IBRD countries),2021,73.219
+TEA,East Asia & Pacific (IDA & IBRD countries),2017,60.279
+TEA,East Asia & Pacific (IDA & IBRD countries),2014,61.344
+TEA,East Asia & Pacific (IDA & IBRD countries),2011,39.603
+EMU,Euro area,2024,94.226
+EMU,Euro area,2021,96.774
+EMU,Euro area,2017,92.822
+EMU,Euro area,2014,91.021
+EMU,Euro area,2011,89.519
+ECS,Europe & Central Asia,2024,83.858
+ECS,Europe & Central Asia,2021,85.801
+ECS,Europe & Central Asia,2017,76.346
+ECS,Europe & Central Asia,2014,73.738
+ECS,Europe & Central Asia,2011,68.202
+ECA,Europe & Central Asia (excluding high income),2024,71.253
+ECA,Europe & Central Asia (excluding high income),2021,62.165
+ECA,Europe & Central Asia (excluding high income),2017,48.942
+ECA,Europe & Central Asia (excluding high income),2014,43.128
+ECA,Europe & Central Asia (excluding high income),2011,32.806
+TEC,Europe & Central Asia (IDA & IBRD countries),2024,71.354
+TEC,Europe & Central Asia (IDA & IBRD countries),2021,73.131
+TEC,Europe & Central Asia (IDA & IBRD countries),2017,58.958
+TEC,Europe & Central Asia (IDA & IBRD countries),2014,53.271
+TEC,Europe & Central Asia (IDA & IBRD countries),2011,38.538
+EUU,European Union,2024,91.012
+EUU,European Union,2021,94.555
+EUU,European Union,2017,88.773
+EUU,European Union,2014,86.676
+EUU,European Union,2011,85.169
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2024,48.128
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2021,37.661
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2017,33.898
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2014,28.947
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2011,20.922
+HPC,Heavily indebted poor countries (HIPC),2024,41.35
+HPC,Heavily indebted poor countries (HIPC),2021,31.97
+HPC,Heavily indebted poor countries (HIPC),2017,26.566
+HPC,Heavily indebted poor countries (HIPC),2014,14.442
+HPC,Heavily indebted poor countries (HIPC),2011,6.732
+,High income,2024,90.542
+,High income,2021,92.653
+,High income,2017,86.688
+,High income,2014,85.681
+,High income,2011,79.158
+IBD,IBRD only,2024,74.979
+IBD,IBRD only,2021,72.012
+IBD,IBRD only,2017,62.328
+IBD,IBRD only,2014,53.176
+IBD,IBRD only,2011,34.212
+IBT,IDA & IBRD total,2024,67.789
+IBT,IDA & IBRD total,2021,63.898
+IBT,IDA & IBRD total,2017,55.726
+IBT,IDA & IBRD total,2014,46.808
+IBT,IDA & IBRD total,2011,30.24
+IDB,IDA blend,2024,37.469
+IDB,IDA blend,2021,31.261
+IDB,IDA blend,2017,25.056
+IDB,IDA blend,2014,23.199
+IDB,IDA blend,2011,10.633
+IDX,IDA only,2024,41.364
+IDX,IDA only,2021,35.227
+IDX,IDA only,2017,29.981
+IDX,IDA only,2014,18.233
+IDX,IDA only,2011,12.059
+IDA,IDA total,2024,39.781
+IDA,IDA total,2021,33.764
+IDA,IDA total,2017,28.175
+IDA,IDA total,2014,20.037
+IDA,IDA total,2011,11.499
+LTE,Late-demographic dividend,2024,79.47
+LTE,Late-demographic dividend,2021,79.586
+LTE,Late-demographic dividend,2017,64.553
+LTE,Late-demographic dividend,2014,66.404
+LTE,Late-demographic dividend,2011,43.861
+LCN,Latin America & Caribbean,2024,60.028
+LCN,Latin America & Caribbean,2021,59.848
+LCN,Latin America & Caribbean,2017,42.711
+LCN,Latin America & Caribbean,2014,41.227
+LCN,Latin America & Caribbean,2011,24.138
+LAC,Latin America & Caribbean (excluding high income),2024,59.511
+LAC,Latin America & Caribbean (excluding high income),2021,59.097
+LAC,Latin America & Caribbean (excluding high income),2017,41.682
+LAC,Latin America & Caribbean (excluding high income),2014,40.658
+LAC,Latin America & Caribbean (excluding high income),2011,23.959
+TLA,Latin America & the Caribbean (IDA & IBRD countries),2024,60.028
+TLA,Latin America & the Caribbean (IDA & IBRD countries),2021,59.848
+TLA,Latin America & the Caribbean (IDA & IBRD countries),2017,42.711
+TLA,Latin America & the Caribbean (IDA & IBRD countries),2014,41.125
+TLA,Latin America & the Caribbean (IDA & IBRD countries),2011,24.138
+LDC,Least developed countries: UN classification,2024,38.81
+LDC,Least developed countries: UN classification,2021,33.086
+LDC,Least developed countries: UN classification,2017,27.884
+LDC,Least developed countries: UN classification,2014,15.833
+LDC,Least developed countries: UN classification,2011,9.53
+LMY,Low & middle income,2024,67.62
+LMY,Low & middle income,2021,63.018
+LMY,Low & middle income,2017,55.118
+LMY,Low & middle income,2014,46.088
+LMY,Low & middle income,2011,29.575
+,Low income,2024,36.491
+,Low income,2021,25.371
+,Low income,2017,22.005
+,Low income,2014,11.666
+,Low income,2011,6.187
+,Lower middle income,2024,66.158
+,Lower middle income,2021,59.262
+,Lower middle income,2017,55.976
+,Lower middle income,2014,33.802
+,Lower middle income,2011,20.867
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2024,37.593
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2021,33.597
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2017,35.408
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2014,29.632
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2011,21.322
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2024,33.955
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2021,30.019
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2017,31.5
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2014,25.139
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2011,18.161
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2024,33.961
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2021,30.104
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2017,31.633
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2014,25.204
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2011,18.227
+MIC,Middle income,2024,69.583
+MIC,Middle income,2021,65.659
+MIC,Middle income,2017,57.101
+MIC,Middle income,2014,48.235
+MIC,Middle income,2011,30.771
+NAC,North America,2024,95.911
+NAC,North America,2021,92.105
+NAC,North America,2017,86.73
+NAC,North America,2014,88.792
+NAC,North America,2011,80.081
+OED,OECD members,2024,86.931
+OED,OECD members,2021,86.407
+OED,OECD members,2017,81.702
+OED,OECD members,2014,81.853
+OED,OECD members,2011,77.334
+OSS,Other small states,2024,80.834
+OSS,Other small states,2021,82.914
+OSS,Other small states,2017,84.788
+OSS,Other small states,2014,75.327
+OSS,Other small states,2011,64.367
+PST,Post-demographic dividend,2024,94.994
+PST,Post-demographic dividend,2021,94.807
+PST,Post-demographic dividend,2017,89.502
+PST,Post-demographic dividend,2014,89.467
+PST,Post-demographic dividend,2011,85.066
+PRE,Pre-demographic dividend,2024,43.308
+PRE,Pre-demographic dividend,2021,31.62
+PRE,Pre-demographic dividend,2017,27.466
+PRE,Pre-demographic dividend,2014,19.937
+PRE,Pre-demographic dividend,2011,8.41
+SST,Small states,2024,79.112
+SST,Small states,2021,82.914
+SST,Small states,2017,83.26
+SST,Small states,2014,73.508
+SST,Small states,2011,64.367
+SAS,South Asia,2024,80.765
+SAS,South Asia,2021,74.869
+SAS,South Asia,2017,72.601
+SAS,South Asia,2014,41.702
+SAS,South Asia,2011,26.452
+TSA,South Asia (IDA & IBRD),2024,80.765
+TSA,South Asia (IDA & IBRD),2021,74.869
+TSA,South Asia (IDA & IBRD),2017,72.601
+TSA,South Asia (IDA & IBRD),2014,41.702
+TSA,South Asia (IDA & IBRD),2011,26.452
+SSF,Sub-Saharan Africa,2024,47.191
+SSF,Sub-Saharan Africa,2021,38.43
+SSF,Sub-Saharan Africa,2017,31.652
+SSF,Sub-Saharan Africa,2014,23.72
+SSF,Sub-Saharan Africa,2011,12.75
+SSA,Sub-Saharan Africa (excluding high income),2024,47.191
+SSA,Sub-Saharan Africa (excluding high income),2021,38.43
+SSA,Sub-Saharan Africa (excluding high income),2017,31.652
+SSA,Sub-Saharan Africa (excluding high income),2014,23.72
+SSA,Sub-Saharan Africa (excluding high income),2011,12.75
+TSS,Sub-Saharan Africa (IDA & IBRD countries),2024,47.191
+TSS,Sub-Saharan Africa (IDA & IBRD countries),2021,38.43
+TSS,Sub-Saharan Africa (IDA & IBRD countries),2017,31.652
+TSS,Sub-Saharan Africa (IDA & IBRD countries),2014,23.72
+TSS,Sub-Saharan Africa (IDA & IBRD countries),2011,12.75
+,Upper middle income,2024,72.324
+,Upper middle income,2021,70.742
+,Upper middle income,2017,57.902
+,Upper middle income,2014,58.249
+,Upper middle income,2011,37.435
+WLD,World,2024,72.253
+WLD,World,2021,69.029
+WLD,World,2017,61.556
+WLD,World,2014,54.46
+WLD,World,2011,41.437
+AFG,Afghanistan,2017,13.803
+ALB,Albania,2024,30.175
+ALB,Albania,2021,27.266
+ALB,Albania,2017,22.751
+ALB,Albania,2014,23.89
+ALB,Albania,2011,17.519
+DZA,Algeria,2024,31.249
+DZA,Algeria,2021,31.906
+DZA,Algeria,2017,34.971
+DZA,Algeria,2014,36.971
+DZA,Algeria,2011,23.095
+AGO,Angola,2014,12.544
+ARG,Argentina,2024,74.665
+ARG,Argentina,2021,65.235
+ARG,Argentina,2017,38.061
+ARG,Argentina,2014,44.627
+ARG,Argentina,2011,19.675
+ARM,Armenia,2024,64.043
+ARM,Armenia,2021,45.45
+ARM,Armenia,2017,34.419
+ARM,Armenia,2014,11.093
+ARM,Armenia,2011,15.036
+AUS,Australia,2024,96.818
+AUS,Australia,2021,98.305
+AUS,Australia,2017,99.288
+AUS,Australia,2014,100.0
+AUS,Australia,2011,97.954
+AUT,Austria,2024,99.191
+AUT,Austria,2021,100.0
+AUT,Austria,2017,97.907
+AUT,Austria,2014,96.274
+AUT,Austria,2011,94.723
+AZE,Azerbaijan,2024,41.158
+AZE,Azerbaijan,2022,35.579
+AZE,Azerbaijan,2017,18.135
+AZE,Azerbaijan,2014,24.793
+AZE,Azerbaijan,2011,8.155
+BHR,Bahrain,2024,77.338
+BHR,Bahrain,2017,75.822
+BHR,Bahrain,2014,81.03
+BHR,Bahrain,2011,66.148
+BGD,Bangladesh,2024,35.547
+BGD,Bangladesh,2021,48.651
+BGD,Bangladesh,2017,40.079
+BGD,Bangladesh,2014,23.034
+BGD,Bangladesh,2011,19.064
+BLR,Belarus,2017,74.413
+BLR,Belarus,2014,66.558
+BLR,Belarus,2011,50.42
+BEL,Belgium,2024,98.716
+BEL,Belgium,2021,97.936
+BEL,Belgium,2017,98.857
+BEL,Belgium,2014,98.606
+BEL,Belgium,2011,93.812
+BLZ,Belize,2024,63.765
+BLZ,Belize,2014,37.38
+BEN,Benin,2024,41.503
+BEN,Benin,2021,41.192
+BEN,Benin,2017,31.853
+BEN,Benin,2014,10.013
+BEN,Benin,2011,3.578
+BTN,Bhutan,2014,24.9
+BOL,Bolivia,2024,45.56
+BOL,Bolivia,2021,56.288
+BOL,Bolivia,2017,42.828
+BOL,Bolivia,2014,25.917
+BOL,Bolivia,2011,14.35
+BIH,Bosnia and Herzegovina,2024,70.384
+BIH,Bosnia and Herzegovina,2021,72.295
+BIH,Bosnia and Herzegovina,2017,47.502
+BIH,Bosnia and Herzegovina,2014,40.774
+BIH,Bosnia and Herzegovina,2011,42.759
+BWA,Botswana,2024,49.437
+BWA,Botswana,2022,47.592
+BWA,Botswana,2017,34.667
+BWA,Botswana,2014,31.969
+BWA,Botswana,2011,14.219
+BRA,Brazil,2024,78.098
+BRA,Brazil,2021,81.978
+BRA,Brazil,2017,56.625
+BRA,Brazil,2014,57.228
+BRA,Brazil,2011,37.527
+BGR,Bulgaria,2024,77.655
+BGR,Bulgaria,2021,73.867
+BGR,Bulgaria,2017,54.548
+BGR,Bulgaria,2014,49.363
+BGR,Bulgaria,2011,36.841
+BFA,Burkina Faso,2024,38.535
+BFA,Burkina Faso,2021,25.499
+BFA,Burkina Faso,2017,26.742
+BFA,Burkina Faso,2014,6.429
+BFA,Burkina Faso,2011,6.527
+KHM,Cambodia,2024,28.127
+KHM,Cambodia,2021,23.345
+KHM,Cambodia,2017,14.304
+KHM,Cambodia,2014,16.307
+CMR,Cameroon,2024,44.892
+CMR,Cameroon,2021,33.886
+CMR,Cameroon,2017,24.98
+CMR,Cameroon,2014,2.304
+CMR,Cameroon,2011,12.946
+CAN,Canada,2024,98.621
+CAN,Canada,2021,99.372
+CAN,Canada,2017,99.778
+CAN,Canada,2014,98.408
+CAN,Canada,2011,93.291
+CAF,Central African Republic,2017,9.202
+TCD,Chad,2024,21.068
+TCD,Chad,2022,23.609
+TCD,Chad,2017,14.144
+TCD,Chad,2014,7.131
+CHL,Chile,2024,75.36
+CHL,Chile,2021,86.429
+CHL,Chile,2017,66.872
+CHL,Chile,2014,53.804
+CHL,Chile,2011,30.449
+CHN,China,2024,82.743
+CHN,China,2021,83.081
+CHN,China,2017,68.885
+CHN,China,2014,72.681
+CHN,China,2011,46.626
+COL,Colombia,2024,42.925
+COL,Colombia,2021,47.672
+COL,Colombia,2017,35.02
+COL,Colombia,2014,24.395
+COL,Colombia,2011,13.839
+COM,Comoros,2024,35.011
+COM,Comoros,2022,26.797
+COM,Comoros,2011,10.596
+COD,"Congo, Dem. Rep.",2024,26.541
+COD,"Congo, Dem. Rep.",2022,17.889
+COD,"Congo, Dem. Rep.",2017,17.39
+COD,"Congo, Dem. Rep.",2014,10.781
+COG,"Congo, Rep.",2024,41.708
+COG,"Congo, Rep.",2021,33.479
+COG,"Congo, Rep.",2017,18.158
+COG,"Congo, Rep.",2014,7.018
+COG,"Congo, Rep.",2011,4.48
+CRI,Costa Rica,2024,62.816
+CRI,Costa Rica,2021,57.234
+CRI,Costa Rica,2017,58.031
+CRI,Costa Rica,2014,56.737
+CRI,Costa Rica,2011,35.477
+CIV,Cote d'Ivoire,2024,43.526
+CIV,Cote d'Ivoire,2021,44.01
+CIV,Cote d'Ivoire,2017,34.168
+CIV,Cote d'Ivoire,2014,24.176
+HRV,Croatia,2024,87.632
+HRV,Croatia,2021,84.459
+HRV,Croatia,2017,80.997
+HRV,Croatia,2014,78.911
+HRV,Croatia,2011,81.355
+CYP,Cyprus,2024,94.178
+CYP,Cyprus,2021,90.751
+CYP,Cyprus,2017,83.807
+CYP,Cyprus,2014,88.005
+CYP,Cyprus,2011,77.837
+CZE,Czechia,2024,85.605
+CZE,Czechia,2021,94.861
+CZE,Czechia,2017,70.644
+CZE,Czechia,2014,77.139
+CZE,Czechia,2011,73.665
+DNK,Denmark,2024,97.754
+DNK,Denmark,2021,100.0
+DNK,Denmark,2017,100.0
+DNK,Denmark,2014,100.0
+DNK,Denmark,2011,99.802
+DOM,Dominican Republic,2024,52.95
+DOM,Dominican Republic,2021,38.882
+DOM,Dominican Republic,2017,42.115
+DOM,Dominican Republic,2014,41.294
+DOM,Dominican Republic,2011,21.702
+ECU,Ecuador,2024,56.445
+ECU,Ecuador,2021,59.15
+ECU,Ecuador,2017,33.395
+ECU,Ecuador,2014,31.04
+ECU,Ecuador,2011,22.754
+EGY,"Egypt, Arab Rep.",2024,33.081
+EGY,"Egypt, Arab Rep.",2021,19.999
+EGY,"Egypt, Arab Rep.",2017,20.32
+EGY,"Egypt, Arab Rep.",2014,5.458
+SLV,El Salvador,2024,24.733
+SLV,El Salvador,2021,23.084
+SLV,El Salvador,2017,19.292
+SLV,El Salvador,2014,21.942
+SLV,El Salvador,2011,5.106
+EST,Estonia,2024,98.047
+EST,Estonia,2021,99.458
+EST,Estonia,2017,96.214
+EST,Estonia,2014,97.208
+EST,Estonia,2011,94.348
+SWZ,Eswatini,2024,54.479
+SWZ,Eswatini,2022,61.21
+SWZ,Eswatini,2011,16.405
+ETH,Ethiopia,2024,42.576
+ETH,Ethiopia,2022,34.693
+ETH,Ethiopia,2017,22.412
+ETH,Ethiopia,2014,15.008
+FIN,Finland,2024,100.0
+FIN,Finland,2021,98.824
+FIN,Finland,2017,99.463
+FIN,Finland,2014,100.0
+FIN,Finland,2011,99.923
+FRA,France,2024,98.714
+FRA,France,2021,98.402
+FRA,France,2017,93.469
+FRA,France,2014,94.481
+FRA,France,2011,95.675
+GAB,Gabon,2024,59.957
+GAB,Gabon,2021,58.612
+GAB,Gabon,2017,49.829
+GAB,Gabon,2014,17.554
+GAB,Gabon,2011,8.506
+GMB,"Gambia, The",2024,34.409
+GMB,"Gambia, The",2022,28.739
+GMB,"Gambia, The",2017,20.558
+GEO,Georgia,2024,69.124
+GEO,Georgia,2021,62.446
+GEO,Georgia,2017,46.121
+GEO,Georgia,2014,28.38
+GEO,Georgia,2011,22.063
+DEU,Germany,2024,98.553
+DEU,Germany,2021,99.941
+DEU,Germany,2017,98.122
+DEU,Germany,2014,96.991
+DEU,Germany,2011,98.132
+GHA,Ghana,2024,69.578
+GHA,Ghana,2021,54.719
+GHA,Ghana,2017,48.344
+GHA,Ghana,2014,33.52
+GHA,Ghana,2011,18.389
+GRC,Greece,2024,79.598
+GRC,Greece,2021,91.642
+GRC,Greece,2017,81.518
+GRC,Greece,2014,82.355
+GRC,Greece,2011,69.745
+GTM,Guatemala,2024,28.336
+GTM,Guatemala,2022,33.875
+GTM,Guatemala,2017,30.419
+GTM,Guatemala,2014,29.084
+GTM,Guatemala,2011,11.744
+GIN,Guinea,2024,29.301
+GIN,Guinea,2021,23.765
+GIN,Guinea,2017,19.903
+HTI,Haiti,2017,17.88
+HTI,Haiti,2014,13.308
+HND,Honduras,2024,33.707
+HND,Honduras,2021,26.972
+HND,Honduras,2017,33.101
+HND,Honduras,2014,20.855
+HND,Honduras,2011,8.106
+HKG,"Hong Kong SAR, China",2024,93.766
+HKG,"Hong Kong SAR, China",2021,96.463
+HKG,"Hong Kong SAR, China",2017,92.374
+HKG,"Hong Kong SAR, China",2014,94.036
+HUN,Hungary,2024,78.862
+HUN,Hungary,2021,81.245
+HUN,Hungary,2017,67.67
+HUN,Hungary,2014,66.575
+HUN,Hungary,2011,67.832
+ISL,Iceland,2024,100.0
+ISL,Iceland,2021,100.0
+IND,India,2024,86.317
+IND,India,2021,78.253
+IND,India,2017,77.083
+IND,India,2014,43.611
+IND,India,2011,26.971
+IDN,Indonesia,2024,48.419
+IDN,Indonesia,2021,46.931
+IDN,Indonesia,2017,36.596
+IDN,Indonesia,2014,22.134
+IDN,Indonesia,2011,10.973
+IRN,"Iran, Islamic Rep.",2024,86.865
+IRN,"Iran, Islamic Rep.",2021,87.396
+IRN,"Iran, Islamic Rep.",2017,93.246
+IRN,"Iran, Islamic Rep.",2014,89.899
+IRN,"Iran, Islamic Rep.",2011,67.512
+IRQ,Iraq,2024,20.221
+IRQ,Iraq,2021,14.433
+IRQ,Iraq,2017,18.693
+IRQ,Iraq,2014,8.429
+IRQ,Iraq,2011,6.697
+IRL,Ireland,2024,99.025
+IRL,Ireland,2021,99.287
+IRL,Ireland,2017,92.939
+IRL,Ireland,2014,92.254
+IRL,Ireland,2011,93.08
+ISR,Israel,2024,80.352
+ISR,Israel,2021,89.024
+ISR,Israel,2017,85.69
+ISR,Israel,2014,85.069
+ISR,Israel,2011,84.432
+ITA,Italy,2024,82.122
+ITA,Italy,2021,94.791
+ITA,Italy,2017,90.631
+ITA,Italy,2014,82.628
+ITA,Italy,2011,62.352
+JAM,Jamaica,2021,67.689
+JAM,Jamaica,2014,69.228
+JAM,Jamaica,2011,62.044
+JPN,Japan,2024,97.679
+JPN,Japan,2021,98.468
+JPN,Japan,2017,97.54
+JPN,Japan,2014,96.974
+JPN,Japan,2011,95.301
+JOR,Jordan,2024,35.715
+JOR,Jordan,2021,37.012
+JOR,Jordan,2017,32.88
+JOR,Jordan,2014,16.335
+JOR,Jordan,2011,13.055
+KAZ,Kazakhstan,2024,83.341
+KAZ,Kazakhstan,2021,82.083
+KAZ,Kazakhstan,2017,48.806
+KAZ,Kazakhstan,2014,44.728
+KAZ,Kazakhstan,2011,33.628
+KEN,Kenya,2024,83.876
+KEN,Kenya,2021,67.45
+KEN,Kenya,2017,70.453
+KEN,Kenya,2014,63.169
+KEN,Kenya,2011,19.435
+KOR,"Korea, Rep.",2024,94.189
+KOR,"Korea, Rep.",2021,96.887
+KOR,"Korea, Rep.",2017,92.149
+KOR,"Korea, Rep.",2014,94.352
+KOR,"Korea, Rep.",2011,90.347
+XKX,Kosovo,2024,66.687
+XKX,Kosovo,2021,51.865
+XKX,Kosovo,2017,44.333
+XKX,Kosovo,2014,40.213
+XKX,Kosovo,2011,29.867
+KWT,Kuwait,2024,63.605
+KWT,Kuwait,2017,70.801
+KWT,Kuwait,2014,63.673
+KWT,Kuwait,2011,84.003
+KGZ,Kyrgyz Republic,2024,65.589
+KGZ,Kyrgyz Republic,2021,44.089
+KGZ,Kyrgyz Republic,2017,35.677
+KGZ,Kyrgyz Republic,2014,12.157
+LAO,Lao PDR,2024,18.273
+LAO,Lao PDR,2021,22.805
+LAO,Lao PDR,2017,17.37
+LAO,Lao PDR,2011,20.683
+LVA,Latvia,2024,91.644
+LVA,Latvia,2021,94.056
+LVA,Latvia,2017,88.524
+LVA,Latvia,2014,86.514
+LVA,Latvia,2011,84.569
+LBN,Lebanon,2024,17.554
+LBN,Lebanon,2021,12.855
+LBN,Lebanon,2017,29.894
+LBN,Lebanon,2014,28.353
+LBN,Lebanon,2011,18.019
+LSO,Lesotho,2022,58.639
+LSO,Lesotho,2017,32.394
+LSO,Lesotho,2011,7.099
+LBR,Liberia,2024,43.008
+LBR,Liberia,2021,42.104
+LBR,Liberia,2017,26.603
+LBY,Libya,2024,30.023
+LBY,Libya,2017,58.277
+LTU,Lithuania,2024,97.783
+LTU,Lithuania,2021,91.334
+LTU,Lithuania,2017,77.934
+LTU,Lithuania,2014,69.121
+LTU,Lithuania,2011,69.342
+LUX,Luxembourg,2017,98.317
+LUX,Luxembourg,2014,95.239
+LUX,Luxembourg,2011,92.044
+MDG,Madagascar,2024,14.112
+MDG,Madagascar,2022,14.939
+MDG,Madagascar,2017,12.343
+MWI,Malawi,2024,38.083
+MWI,Malawi,2021,33.094
+MWI,Malawi,2017,21.205
+MWI,Malawi,2014,9.356
+MWI,Malawi,2011,10.871
+MYS,Malaysia,2024,82.044
+MYS,Malaysia,2021,82.981
+MYS,Malaysia,2017,80.505
+MYS,Malaysia,2014,75.277
+MYS,Malaysia,2011,47.811
+MDV,Maldives,2017,71.408
+MLI,Mali,2024,45.485
+MLI,Mali,2021,37.513
+MLI,Mali,2017,31.261
+MLI,Mali,2014,15.358
+MLT,Malta,2024,93.425
+MLT,Malta,2021,93.345
+MLT,Malta,2017,94.656
+MLT,Malta,2014,94.618
+MLT,Malta,2011,94.86
+MRT,Mauritania,2024,24.326
+MRT,Mauritania,2022,22.831
+MUS,Mauritius,2024,86.334
+MUS,Mauritius,2021,90.551
+MUS,Mauritius,2017,86.319
+MUS,Mauritius,2014,71.955
+MUS,Mauritius,2011,69.495
+MEX,Mexico,2024,39.604
+MEX,Mexico,2022,32.069
+MEX,Mexico,2017,25.214
+MEX,Mexico,2014,29.363
+MEX,Mexico,2011,13.366
+MDA,Moldova,2024,43.55
+MDA,Moldova,2021,54.432
+MDA,Moldova,2017,31.51
+MDA,Moldova,2014,11.078
+MDA,Moldova,2011,9.739
+MNG,Mongolia,2024,97.397
+MNG,Mongolia,2021,98.288
+MNG,Mongolia,2017,90.594
+MNG,Mongolia,2014,89.109
+MNG,Mongolia,2011,70.89
+MNE,Montenegro,2024,66.716
+MNE,Montenegro,2017,60.275
+MNE,Montenegro,2014,46.396
+MNE,Montenegro,2011,42.277
+MAR,Morocco,2024,41.239
+MAR,Morocco,2021,33.933
+MOZ,Mozambique,2024,35.308
+MOZ,Mozambique,2021,34.484
+MOZ,Mozambique,2017,26.801
+MMR,Myanmar,2021,32.986
+MMR,Myanmar,2017,22.544
+MMR,Myanmar,2014,19.354
+NAM,Namibia,2024,59.933
+NAM,Namibia,2021,56.381
+NAM,Namibia,2017,70.417
+NAM,Namibia,2014,40.701
+NPL,Nepal,2024,53.01
+NPL,Nepal,2021,44.553
+NPL,Nepal,2017,37.922
+NPL,Nepal,2014,24.135
+NPL,Nepal,2011,14.437
+NLD,Netherlands,2024,98.259
+NLD,Netherlands,2021,99.332
+NLD,Netherlands,2017,99.789
+NLD,Netherlands,2014,98.956
+NLD,Netherlands,2011,99.511
+NZL,New Zealand,2024,96.808
+NZL,New Zealand,2021,96.875
+NZL,New Zealand,2017,98.967
+NZL,New Zealand,2014,99.362
+NZL,New Zealand,2011,99.377
+NIC,Nicaragua,2024,19.594
+NIC,Nicaragua,2021,21.356
+NIC,Nicaragua,2017,19.938
+NIC,Nicaragua,2014,8.838
+NIC,Nicaragua,2011,5.201
+NER,Niger,2024,17.506
+NER,Niger,2022,12.168
+NER,Niger,2017,10.494
+NGA,Nigeria,2024,46.744
+NGA,Nigeria,2021,32.692
+NGA,Nigeria,2017,24.529
+NGA,Nigeria,2014,30.507
+NGA,Nigeria,2011,13.957
+MKD,North Macedonia,2024,78.395
+MKD,North Macedonia,2021,77.691
+MKD,North Macedonia,2017,66.673
+MKD,North Macedonia,2014,59.839
+MKD,North Macedonia,2011,69.299
+NOR,Norway,2024,97.724
+NOR,Norway,2021,98.68
+NOR,Norway,2017,99.362
+NOR,Norway,2014,100.0
+OMN,Oman,2024,67.415
+OMN,Oman,2011,65.954
+PAK,Pakistan,2024,13.606
+PAK,Pakistan,2021,17.611
+PAK,Pakistan,2017,14.216
+PAK,Pakistan,2014,9.755
+PAK,Pakistan,2011,4.808
+PAN,Panama,2024,45.482
+PAN,Panama,2021,32.413
+PAN,Panama,2017,32.864
+PAN,Panama,2014,31.858
+PAN,Panama,2011,18.04
+PRY,Paraguay,2024,50.078
+PRY,Paraguay,2021,47.839
+PRY,Paraguay,2017,38.296
+PRY,Paraguay,2011,5.598
+PER,Peru,2024,44.624
+PER,Peru,2021,45.536
+PER,Peru,2017,27.025
+PER,Peru,2014,15.723
+PER,Peru,2011,5.128
+PHL,Philippines,2024,34.44
+PHL,Philippines,2021,33.987
+PHL,Philippines,2017,18.026
+PHL,Philippines,2014,18.038
+PHL,Philippines,2011,9.889
+POL,Poland,2024,80.082
+POL,Poland,2021,93.924
+POL,Poland,2017,84.221
+POL,Poland,2014,71.322
+POL,Poland,2011,62.184
+PRT,Portugal,2024,87.698
+PRT,Portugal,2021,87.62
+PRT,Portugal,2017,87.461
+PRT,Portugal,2014,80.176
+PRT,Portugal,2011,73.399
+PRI,Puerto Rico (US),2014,56.04
+QAT,Qatar,2011,53.817
+ROU,Romania,2024,55.418
+ROU,Romania,2021,57.12
+ROU,Romania,2017,37.835
+ROU,Romania,2014,44.847
+ROU,Romania,2011,31.746
+RUS,Russian Federation,2024,70.626
+RUS,Russian Federation,2021,85.811
+RUS,Russian Federation,2017,70.236
+RUS,Russian Federation,2014,63.193
+RUS,Russian Federation,2011,40.38
+RWA,Rwanda,2017,38.652
+RWA,Rwanda,2014,17.087
+RWA,Rwanda,2011,31.14
+SAU,Saudi Arabia,2024,74.615
+SAU,Saudi Arabia,2021,66.611
+SAU,Saudi Arabia,2017,64.564
+SAU,Saudi Arabia,2014,64.824
+SAU,Saudi Arabia,2011,32.775
+SEN,Senegal,2024,68.994
+SEN,Senegal,2021,48.177
+SEN,Senegal,2017,34.489
+SEN,Senegal,2014,4.392
+SRB,Serbia,2024,75.139
+SRB,Serbia,2021,84.281
+SRB,Serbia,2017,64.529
+SRB,Serbia,2014,82.516
+SRB,Serbia,2011,48.655
+SLE,Sierra Leone,2024,27.457
+SLE,Sierra Leone,2021,20.673
+SLE,Sierra Leone,2017,12.921
+SGP,Singapore,2024,95.761
+SGP,Singapore,2021,95.549
+SGP,Singapore,2017,96.378
+SGP,Singapore,2014,96.275
+SVK,Slovak Republic,2024,87.015
+SVK,Slovak Republic,2021,90.83
+SVK,Slovak Republic,2017,77.937
+SVK,Slovak Republic,2014,69.867
+SVK,Slovak Republic,2011,72.788
+SVN,Slovenia,2024,98.083
+SVN,Slovenia,2021,97.617
+SVN,Slovenia,2017,95.461
+SVN,Slovenia,2014,95.74
+SVN,Slovenia,2011,94.787
+SOM,"Somalia, Fed. Rep.",2014,27.357
+ZAF,South Africa,2024,74.216
+ZAF,South Africa,2021,77.822
+ZAF,South Africa,2017,62.635
+ZAF,South Africa,2014,56.353
+ZAF,South Africa,2011,39.555
+ESP,Spain,2024,98.757
+ESP,Spain,2021,97.931
+ESP,Spain,2017,93.089
+ESP,Spain,2014,96.635
+ESP,Spain,2011,91.882
+LKA,Sri Lanka,2024,80.186
+LKA,Sri Lanka,2021,87.079
+LKA,Sri Lanka,2017,70.584
+LKA,Sri Lanka,2014,78.699
+LKA,Sri Lanka,2011,59.135
+SDN,Sudan,2014,7.527
+SWE,Sweden,2024,96.619
+SWE,Sweden,2021,99.221
+SWE,Sweden,2017,99.668
+SWE,Sweden,2014,99.342
+SWE,Sweden,2011,98.03
+CHE,Switzerland,2024,98.282
+CHE,Switzerland,2021,99.486
+CHE,Switzerland,2017,97.438
+CHE,Switzerland,2014,98.867
+SYR,Syrian Arab Republic,2011,23.788
+TJK,Tajikistan,2024,49.965
+TJK,Tajikistan,2021,38.229
+TJK,Tajikistan,2017,38.475
+TJK,Tajikistan,2014,5.792
+TZA,Tanzania,2024,50.852
+TZA,Tanzania,2021,39.016
+TZA,Tanzania,2017,37.251
+TZA,Tanzania,2014,24.768
+TZA,Tanzania,2011,8.77
+THA,Thailand,2024,91.186
+THA,Thailand,2021,97.68
+THA,Thailand,2017,77.547
+THA,Thailand,2014,71.359
+THA,Thailand,2011,64.532
+TGO,Togo,2024,43.651
+TGO,Togo,2021,39.04
+TGO,Togo,2017,34.744
+TGO,Togo,2014,8.141
+TGO,Togo,2011,5.953
+TTO,Trinidad and Tobago,2024,73.972
+TTO,Trinidad and Tobago,2017,77.077
+TUN,Tunisia,2024,21.656
+TUN,Tunisia,2021,32.02
+TUN,Tunisia,2017,21.05
+TUN,Tunisia,2014,14.808
+TUR,Turkiye,2024,75.537
+TUR,Turkiye,2021,61.374
+TUR,Turkiye,2017,56.375
+TUR,Turkiye,2014,51.132
+TUR,Turkiye,2011,47.106
+TKM,Turkmenistan,2017,39.421
+UGA,Uganda,2024,66.887
+UGA,Uganda,2021,51.388
+UGA,Uganda,2017,47.299
+UGA,Uganda,2014,28.806
+UGA,Uganda,2011,9.87
+UKR,Ukraine,2024,81.521
+UKR,Ukraine,2021,79.73
+UKR,Ukraine,2017,53.26
+UKR,Ukraine,2014,43.739
+UKR,Ukraine,2011,30.245
+ARE,United Arab Emirates,2021,83.396
+ARE,United Arab Emirates,2017,82.99
+ARE,United Arab Emirates,2014,77.693
+ARE,United Arab Emirates,2011,52.898
+GBR,United Kingdom,2024,100.0
+GBR,United Kingdom,2021,99.568
+GBR,United Kingdom,2017,94.474
+GBR,United Kingdom,2014,98.084
+GBR,United Kingdom,2011,96.649
+USA,United States,2024,95.577
+USA,United States,2021,91.246
+USA,United States,2017,85.219
+USA,United States,2014,87.691
+USA,United States,2011,78.578
+URY,Uruguay,2024,62.85
+URY,Uruguay,2021,63.229
+URY,Uruguay,2017,48.615
+URY,Uruguay,2014,33.211
+URY,Uruguay,2011,8.817
+UZB,Uzbekistan,2024,61.699
+UZB,Uzbekistan,2021,41.495
+UZB,Uzbekistan,2017,30.918
+UZB,Uzbekistan,2014,34.861
+UZB,Uzbekistan,2011,19.284
+VEN,"Venezuela, RB",2024,84.429
+VEN,"Venezuela, RB",2021,78.209
+VEN,"Venezuela, RB",2017,60.184
+VEN,"Venezuela, RB",2014,48.031
+VEN,"Venezuela, RB",2011,30.745
+VNM,Viet Nam,2024,48.109
+VNM,Viet Nam,2022,40.69
+VNM,Viet Nam,2017,20.278
+VNM,Viet Nam,2014,18.712
+VNM,Viet Nam,2011,11.049
+PSE,West Bank and Gaza,2024,33.106
+PSE,West Bank and Gaza,2021,17.44
+PSE,West Bank and Gaza,2017,11.982
+PSE,West Bank and Gaza,2014,15.64
+PSE,West Bank and Gaza,2011,7.994
+YEM,"Yemen, Rep.",2022,6.505
+ZMB,Zambia,2024,58.796
+ZMB,Zambia,2021,32.914
+ZMB,Zambia,2017,31.245
+ZMB,Zambia,2014,20.572
+ZMB,Zambia,2011,8.767
+ZWE,Zimbabwe,2024,38.214
+ZWE,Zimbabwe,2021,46.923
+ZWE,Zimbabwe,2017,43.601
+ZWE,Zimbabwe,2014,16.303
+ZWE,Zimbabwe,2011,24.093
